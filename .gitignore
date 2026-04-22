@@ -1,0 +1,90 @@
+# =========================
+# 🔹 Python basics
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# =========================
+# 🔹 Packaging
+# =========================
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# =========================
+# 🔹 Logs & temp files
+# =========================
+*.log
+logs/
+tmp/
+temp/
+
+# =========================
+# 🔹 Environment variables (VERY IMPORTANT)
+# =========================
+.env
+.env.*
+*.env
+
+# =========================
+# 🔹 Jupyter / notebooks
+# =========================
+.ipynb_checkpoints
+
+# =========================
+# 🔹 GenAI / ML specific
+# =========================
+
+# Model weights (HUGE files)
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.onnx
+
+# HuggingFace cache
+.cache/
+.huggingface/
+transformers_cache/
+
+# Datasets
+data/
+datasets/
+*.csv
+*.jsonl
+*.parquet
+
+# Experiment tracking
+mlruns/
+wandb/
+
+# Vector DB / embeddings
+chroma/
+faiss_index/
+*.faiss
+
+# =========================
+# 🔹 API keys / secrets
+# =========================
+secrets.json
+config.yaml
+
+# =========================
+# 🔹 IDE / Editor
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# 🔹 OS files
+# =========================
+.DS_Store
+Thumbs.db
